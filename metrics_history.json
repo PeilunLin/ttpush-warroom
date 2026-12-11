@@ -1370,5 +1370,33 @@
             "expire_20260930_coins": 0,
             "expire_20270930_coins": 43393894
         }
+    },
+    "統計區間：115/12/04 — 115/12/10": {
+        "k1_metrics": {
+            "actual_total_users": 150742,
+            "derived_weekly_new_users": 61,
+            "total_push_accumulated": 6928,
+            "weekly_push_current": 8
+        },
+        "k2_metrics": {
+            "weekly_coins_issued": 2508620,
+            "weekly_coins_redeemed_audited": 2593900,
+            "active_stores_count": 115,
+            "new_stores_adjusted": 0,
+            "total_accumulated_coins": 421698335,
+            "total_stores_accumulated": 716
+        },
+        "k3_metrics": {
+            "b110": "176,839,060",
+            "b111": "67,113,280",
+            "b112": "66,302,010",
+            "b113": "104,541,785",
+            "b114": "82,390,693",
+            "b115": "117,709,040"
+        },
+        "k4_metrics": {
+            "expire_20260930_coins": 0,
+            "expire_20270930_coins": 43330389
+        }
     }
 }
